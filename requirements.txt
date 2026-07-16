@@ -1,5 +1,7 @@
-streamlit==1.54.0
-numpy==2.2.6
-opencv-python-headless==4.11.0.86
-tensorflow==2.21.0
-streamlit-drawable-canvas==0.9.3
+streamlit
+tensorflow
+numpy
+opencv-python-headless
+streamlit-drawable-canvas
+plotly
+pandas
