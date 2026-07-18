@@ -139,8 +139,6 @@ The application will open automatically in your browser.
 
 **Sejal Patole**
 
-AI & Machine Learning Enthusiast
-
 ---
 
 ## ⭐ If you found this project useful, consider giving it a star!
