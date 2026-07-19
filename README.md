@@ -1,6 +1,6 @@
 # ✍️ Handwritten Digit Recognition using Deep Learning
 
-A web application built using **TensorFlow**, **Keras**, and **Streamlit** that recognizes handwritten digits (0–9). Users can draw a digit on an interactive canvas, and the trained deep learning model predicts the digit along with its confidence 
+A web application built using **TensorFlow**, **Keras**, and **Streamlit** that recognizes handwritten digits (0–9). Users can draw a digit on an interactive canvas, and the trained deep learning model predicts the digit along with its confidence score.
 
 ---
 
